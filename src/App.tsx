@@ -7,7 +7,7 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { ArrowRight, ChevronDown } from 'lucide-react';
 
-const CTA_URL = "https://linkthem.net/?offer_id=4979&aff_id=158143";
+const CTA_URL = "https://linkthem.net/?offer_id=1323&aff_id=158143";
 
 const BrandLogo = () => (
   <div className="flex flex-col items-center justify-center select-none py-2 shrink-0">
@@ -102,7 +102,7 @@ export default function App() {
         {/* Headline Section */}
         <section className="text-center px-2">
           <h1 className="text-[36px] leading-[1.1] font-black text-brand-primary tracking-tight uppercase">
-            Get up to a <em className="not-italic text-black">$500</em> <br /> Discount Code
+            Get up to a <em className="not-italic text-black">$750</em> <br /> Discount Code
           </h1>
         </section>
 
